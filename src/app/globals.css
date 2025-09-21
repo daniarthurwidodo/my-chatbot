@@ -3,15 +3,32 @@
 @tailwind utilities;
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  /* Monochromatic color scheme based on #161618 */
+  --color-darkest: #0A0A0B;
+  --color-darker: #161618;
+  --color-dark: #252528;
+  --color-medium: #3A3A3F;
+  --color-light: #525258;
+  --color-lighter: #73737A;
+  --color-lightest: #A0A0A7;
+  --color-off-white: #E6E6E9;
+  --color-white: #FFFFFF;
+  
+  /* Semantic color variables */
+  --bg-primary: var(--color-darker);
+  --bg-secondary: var(--color-dark);
+  --bg-tertiary: var(--color-medium);
+  --border-primary: var(--color-light);
+  --border-secondary: var(--color-lighter);
+  --text-primary: var(--color-off-white);
+  --text-secondary: var(--color-lightest);
+  --text-tertiary: var(--color-lighter);
+  --interactive: var(--color-light);
+  --interactive-hover: var(--color-lighter);
+  --interactive-active: var(--color-lightest);
+  
+  --background: var(--bg-primary);
+  --foreground: var(--text-primary);
 }
 
 body {
